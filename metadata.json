@@ -1,0 +1,7 @@
+{
+  "name": "畅记 (Chang Ji)",
+  "description": "A stylish personal manual bookkeeping app with photo attachment support and a soft orange aesthetic.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
